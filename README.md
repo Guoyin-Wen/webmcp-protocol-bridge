@@ -69,18 +69,3 @@ Use $webmcp-agent-bridge to add mushroom x2 on the pizza demo. Call listTools fi
 
 WebMCP test site: [Pizza Maker Demo](https://googlechromelabs.github.io/webmcp-tools/demos/pizza-maker/)
 
-## Publishing To Git
-
-1. Initialize a repository at the folder root (if needed).
-2. Commit `SKILL.md` and `README.md`.
-3. Push to your remote.
-
-Example commands:
-
-```bash
-git init
-git add SKILL.md README.md
-git commit -m "Harden webmcp-agent-bridge policy"
-git remote add origin <your-repo-url>
-git push -u origin main
-```
